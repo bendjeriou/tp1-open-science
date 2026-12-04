@@ -17,4 +17,6 @@ bendjeriou sedjerari Rahmouna
 
 ## Licence
 Ce projet est distribué sous la licence MIT.
+## Méthode
 
+Le taux de croissance est calculé sur la phase exponentielle.
